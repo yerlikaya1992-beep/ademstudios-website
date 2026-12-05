@@ -1,0 +1,82 @@
+/* Adem Studios: light editorial palette */
+:root{color-scheme:light;--bg:#f7f5ef;--panel:#fffefa;--panel2:#ecebff;--text:#1e2040;--muted:#545771;--line:#d8d8e6;--mint:#3832a6;--accent:#4b3ad3;--gold:#ffdf80;--lav:#eeebff;--shadow:0 20px 55px #302c7712}
+body:before{display:none}
+::selection,.skip{background:#ffdf80;color:#25214d}
+.site-header{background:#f7f5eff2;border-color:var(--line)}
+.identity-mark{background:#4737c2;color:white}
+.nav-links,.site-footer .foot-links a{color:var(--muted)}
+.nav-cta,.mobile-menu summary{border-color:#bdb9e4}
+.mobile-menu .mobile-menu-links{background:var(--panel)}
+.mobile-menu-links a:hover{background:#efebff}
+.hero{padding-block:85px 60px}
+.hero-grid{gap:52px}
+.hero h1{font-size:clamp(43px,6vw,78px);line-height:1.04;letter-spacing:-.071em}
+.hero h1 em{color:#4935c4}
+.hero .lead,.page-intro .lead,.richtext p,.richtext li{color:var(--muted)}
+.eyebrow:before{background:#4935c4;box-shadow:0 0 0 5px #e6e1ff}
+.button{border-color:#bcb9d9}
+.button:hover{background:#f0ecff}
+.button-primary{background:#4737c2;border-color:#4737c2;color:white;box-shadow:0 6px 16px #4737c229}
+.button-primary:hover{background:#33249b}
+.button-quiet{color:#362b91;background:#fffefa}
+.orbit{min-height:426px;grid-template-rows:auto minmax(200px,1fr) auto;gap:14px;padding:24px;
+ border:1px solid #d6cff7;border-radius:32px;background:radial-gradient(ellipse at 86% 9%,#fff0c1 0%,transparent 40%),radial-gradient(ellipse at 10% 95%,#ded7fa 0%,transparent 50%),#eeebff;box-shadow:var(--shadow);overflow:hidden}
+.orbit:before{width:min(360px,100%);height:auto;aspect-ratio:1;border:1px solid #a69bdb80;background:none;box-shadow:0 0 0 33px #fff3,0 0 0 63px #b1a4ee24;transform:none}
+.orbit-ring{width:min(283px,90%);height:auto;aspect-ratio:1;border-color:#9c8bdaaf}
+.orbit .orbit-center{width:176px;height:176px;background:linear-gradient(145deg,#6250dd,#352296);border:1px solid #8471f2;box-shadow:0 15px 40px #51429d5c, inset 0 1px #fff6;border-radius:30px}
+.orbit-center span,.orbit-center small{color:white}
+.orbit-center span{font-size:78px}
+.orbit .float-chip,.orbit .chip-four{position:relative;z-index:1;background:#fffefa;border:1px solid #d8d4ed;box-shadow:0 5px 16px #39298713;border-radius:13px;width:100%;padding:10px;justify-self:stretch}
+.orbit .float-chip i{background:#e8e2ff;color:#41339c}
+.orbit .chip-two i{background:#ffe5ef}
+.orbit .chip-three i{background:#e0e9ff}
+.orbit .chip-four i{background:#ffedb9;color:#654710}
+.orbit .chip-four small{color:var(--muted)}
+.stat-strip{padding-inline:3px}
+.stat-strip strong{color:var(--text)}
+.stat-strip .dot{background:#8170d8}
+.compass-section{padding-block:48px 80px}
+.compass-shell{isolation:isolate;border-color:var(--line);background:#eeeafe;box-shadow:var(--shadow)}
+.compass-shell:before{background:radial-gradient(ellipse at 100% 0%,#fff2c9 0%,transparent 45%)}
+.compass-heading p,.compass-choice small,.compass-copy p,.compass-progress-item,.compass-foot{color:var(--muted)}
+.compass-mini-icon{background:#ffedb9;border-color:#e4c874;color:#584200}
+.compass-controls .compass-choice{background:#fffefa;border-color:#d6d3e6;color:var(--text)}
+.compass-choice strong,.compass-foot strong{color:var(--text)}
+.compass-controls .compass-choice:hover{background:#f8f6ff;border-color:#9c8dd7}
+.compass-controls .compass-choice[aria-pressed=true]{background:#e5ddff;border-color:#6550c5;box-shadow:inset 0 0 0 1px #6550c5}
+.compass-controls .choice-ico,.compass-controls .compass-choice[aria-pressed=true] .choice-ico{background:#ece7fb}
+.compass-controls [data-compass-select="familie"] .choice-ico{background:#ffe8f0}
+.compass-controls [data-compass-select="vehicle"] .choice-ico{background:#e3ecff}
+.compass-controls .compass-choice-new .choice-ico,.compass-new-tag{background:#ffedb9;color:#5c4500}
+.compass-panels{background:#fffefa;border-color:#d8d4eb}
+.compass-progress-item b{color:#42349c}
+.compass-kuran{background:linear-gradient(138deg,#dfd7f8,#b8acf0);border-color:#beb1e4}
+.compass-art-label span{background:#272149;color:#fff;border-color:#8277aa}
+.compass-family{background:linear-gradient(138deg,#fbddec,#ebc7e9);border-color:#eabdd4}
+.family-demo small,.demo-saver small{color:#71566a}
+.project-card,.smartkey-card{border-color:var(--line);box-shadow:0 10px 24px #302c770c}
+.project-card:hover{border-color:#8f80cd}
+.visual-quran{background:linear-gradient(140deg,#e9e3ff,#cbd3ff)}
+.visual-family{background:linear-gradient(140deg,#fae1eb,#f0cce6)}
+.visual-dispatch{background:linear-gradient(140deg,#e4edff,#bac9ee)}
+.status{background:#ebe7fc;border-color:#cfc4f2;color:#44339c}
+.status-warm,.smartkey-status{background:#fff0c6;border-color:#e2c973;color:#624900}
+.status-muted{background:#efedf2;border-color:#d8d4df;color:#585568}
+.archive-panel,.about-card,.step,.sidebox,.detail-entry{background:var(--panel);border-color:var(--line)}
+.about-card p,.about-detail,.detail-entry p,.fineprint{color:var(--muted)}
+.richtext .note{background:#f0ebfb}
+.kuran-feature,.portfolio-shot{background:#efecfa;border-color:#d7cdeb;box-shadow:none}
+.kuran-feature figcaption,.portfolio-shot figcaption{color:var(--muted)}
+.kuran-feature figcaption strong{color:var(--text)}
+.cta-panel{background:linear-gradient(130deg,#e8e2fd,#f6efff 63%,#fff1c8);border-color:#d8cfef}
+.cta-panel:after{color:#6752b728}
+.cta-panel p{color:var(--muted)}
+@media(max-width:930px){.hero{padding-block:58px 38px}.hero-grid{gap:26px}.orbit{min-height:350px;grid-template-rows:auto minmax(170px,1fr) auto}}
+@media(max-width:700px){.hero h1{font-size:clamp(36px,10vw,61px)}.orbit{padding:14px;min-height:300px;grid-template-rows:auto minmax(134px,1fr) auto;border-radius:21px;gap:9px}.orbit .orbit-center{width:116px;height:116px;border-radius:21px}.orbit-center span{font-size:54px}.orbit-center small{font-size:8px;letter-spacing:.12em;margin-top:-17px}.orbit .float-chip,.orbit .chip-four{padding:7px;gap:6px;border-radius:10px}.orbit .float-chip small{font-size:9px}.compass-section{padding-block:30px 60px}}
+@media(max-width:360px){.orbit{padding:10px}.orbit .float-chip b{font-size:10px}.orbit .float-chip i{width:23px;height:23px}}
+
+
+/* Finishing touches: stable icon rendering and comfortable headline spacing. */
+.hero h1{letter-spacing:-.056em}
+@media(min-width:931px){.hero h1{font-size:clamp(47px,4.6vw,66px)}}
+.studio-arrow{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.13em}
