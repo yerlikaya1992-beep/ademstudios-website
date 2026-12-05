@@ -96,3 +96,21 @@
 @media(max-width:700px){.compass-controls .compass-choice{padding:8px;gap:7px}.compass-choice .choice-ico{width:29px;height:29px;font-size:15px}.compass-choice strong{font-size:11px;line-height:1.28}.compass-choice small{font-size:9px;line-height:1.3;margin-top:3px}.compass-smartkey{min-height:0;padding:11px}.compass-smartkey-flow{font-size:10px}.project-card.full .visual-smartkey{padding:13px}}
 @media(max-width:355px){.compass-controls .compass-choice{padding:7px 5px;gap:5px}.compass-choice .choice-ico{width:24px;height:24px;font-size:12px}.compass-new-tag{margin-left:1px;padding:0 4px}}
 @media(max-width:700px){#compass-smartkey .compass-smartkey{grid-row:1}}
+/* SmartKey Fleet: shared concept and roadmap accents */
+.compass-smartkey{border-color:#6b8895;background:radial-gradient(ellipse at 2% 5%,#583c435c,transparent 58%),radial-gradient(ellipse at 97% 85%,#20584f93,transparent 62%),#172b3d}
+.compass-smartkey-label{color:#ffd49f;border-color:#bb9365;background:#2c2936;font-weight:700}
+.compass-smartkey img{border-color:#8eacb4;box-shadow:0 12px 30px #08192366}
+.compass-smartkey-flow span{border-color:#718d9e;background:#20374c}
+.compass-smartkey-flow span:first-child{color:#ffdcaa;border-color:#9c7858;background:#3c3240}
+.compass-smartkey-flow span:first-child b{color:#ffd08c}
+.compass-smartkey-flow span:nth-child(2){color:#e0eaff}
+.compass-smartkey-flow span:nth-child(2) b{color:#b6d2fb}
+.compass-smartkey-flow span:last-child{color:#cbfce0;border-color:#5f9a87;background:#20473f}
+.project-card.full .visual-smartkey{background:radial-gradient(ellipse at 10% 12%,#68475175,transparent 63%),radial-gradient(ellipse at 93% 96%,#235c547a,transparent 65%),#182c3f}
+.smartkey-roadmap{border-color:#7d97a6;background:linear-gradient(155deg,#1d3448,#183138)}
+.smartkey-roadmap-icon{color:#ffdba5;background:#4b3b44}
+.smartkey-roadmap li b{display:grid;place-items:center;min-width:30px;height:28px;border-radius:8px;background:#37495e;color:#d4e5ff}
+.smartkey-roadmap li:first-child b{background:#523f47;color:#ffdca7}
+.smartkey-roadmap li:last-child b{background:#28554c;color:#c5f6df}
+.smartkey-roadmap li.smartkey-roadmap-next{background:#26435b;border-color:#688bad}
+.smartkey-roadmap li.smartkey-roadmap-next small{color:#c6dcf8}
