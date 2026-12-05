@@ -85,3 +85,17 @@ h1,h2,h3{line-height:1.16;letter-spacing:-.045em}h1{font-size:clamp(44px,6vw,80p
 .smartkey-route span{padding:7px 3px;border:1px solid #456b64;border-radius:8px;text-align:center;font-size:clamp(10px,2vw,12px);color:#d7efe5;overflow-wrap:anywhere}
 .smartkey-route b{font-size:.84em;color:#a4e7c7;margin-right:2px}
 @media(max-width:700px){.project-card.full .visual-smartkey{height:auto;min-height:180px;padding:16px}.smartkey-preview{padding:15px;gap:10px;grid-template-columns:42px minmax(0,1fr)}.smartkey-symbol{width:42px;height:42px}.smartkey-symbol svg{width:25px;height:25px}}
+/* Portfolio: artwork and public development screenshots */
+.project-card.full .visual-smartkey{padding:18px}
+.smartkey-preview{max-width:460px;padding:12px;gap:10px;grid-template-columns:1fr}
+.smartkey-cabinet{display:block;width:100%;height:auto;max-height:182px;border-radius:12px;object-fit:contain;background:#112830}
+.smartkey-caption{padding-inline:3px}
+.project-card .visual-kuran-preview{position:relative;background:#173248;padding:0}
+.visual-kuran-preview img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 58%}
+.kuran-art-label{position:absolute;left:12px;bottom:12px;padding:5px 9px;border-radius:8px;color:#f0f9ff;background:#152a3aeb;font-size:11px;line-height:1.35}
+.kuran-feature{margin:18px 0;display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);align-items:center;gap:18px;padding:14px;border:1px solid #405f75;border-radius:16px;background:#172b3b}
+.kuran-feature img{width:100%;height:auto;display:block;border-radius:10px}
+.kuran-feature figcaption{font-size:14px;color:#cbdde8;line-height:1.55}
+.kuran-feature figcaption strong{display:block;color:#f3faff;font-size:16px;margin-bottom:5px}
+@media(max-width:700px){.project-card.full .visual-smartkey{padding:12px}.smartkey-cabinet{max-height:150px}.kuran-feature{grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:12px;padding:10px}.kuran-feature figcaption{font-size:12px}.kuran-feature figcaption strong{font-size:14px}}
+@media(max-width:360px){.kuran-feature{grid-template-columns:1fr}.kuran-feature img{max-width:155px;margin-inline:auto}}
