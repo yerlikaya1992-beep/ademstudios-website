@@ -73,3 +73,15 @@ h1,h2,h3{line-height:1.16;letter-spacing:-.045em}h1{font-size:clamp(44px,6vw,80p
 
 /* Kleine Smartphones: Menü bleibt in einer Zeile und vollständig bedienbar. */
 @media(max-width:420px){.identity strong{font-size:14px}.identity small{font-size:10px}.mobile-menu summary{white-space:nowrap;font-size:12px;padding:9px 10px}}
+/* SmartKey Fleet: Konzeptgrafik */
+.smartkey-card{border-color:#405e68}
+.smartkey-status{color:#c4f6df;background:#173c37;border-color:#416b60}
+.project-card.full .visual-smartkey{padding:24px;background:radial-gradient(ellipse at 82% 0%,#224a47,transparent 65%),linear-gradient(145deg,#13232c,#10191f)}
+.smartkey-preview{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center;gap:15px;width:100%;max-width:388px;padding:24px;border:1px solid #5b8679;border-radius:20px;background:#10272be8;box-shadow:0 12px 35px #06141870;color:#f3fbf7}
+.smartkey-symbol{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:#254e47;color:#b9f4d8}
+.smartkey-preview small{display:block;color:#a6d9cd;font-size:10px;letter-spacing:.11em}
+.smartkey-preview strong{display:block;margin-top:3px;font-size:clamp(14px,2.4vw,20px);line-height:1.22}
+.smartkey-route{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.smartkey-route span{padding:7px 3px;border:1px solid #456b64;border-radius:8px;text-align:center;font-size:clamp(10px,2vw,12px);color:#d7efe5;overflow-wrap:anywhere}
+.smartkey-route b{font-size:.84em;color:#a4e7c7;margin-right:2px}
+@media(max-width:700px){.project-card.full .visual-smartkey{height:auto;min-height:180px;padding:16px}.smartkey-preview{padding:15px;gap:10px;grid-template-columns:42px minmax(0,1fr)}.smartkey-symbol{width:42px;height:42px}.smartkey-symbol svg{width:25px;height:25px}}
