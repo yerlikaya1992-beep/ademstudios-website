@@ -80,3 +80,18 @@ body:before{display:none}
 .hero h1{letter-spacing:-.056em}
 @media(min-width:931px){.hero h1{font-size:clamp(47px,4.6vw,66px)}}
 .studio-arrow{display:inline-block;width:1em;height:1em;flex:none;vertical-align:-.13em}
+
+/* Official Familienreise screenshots */
+.family-store-gallery{margin:22px 0}
+.family-store-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.detail-entry .family-store-grid a{display:flex;flex-direction:column;align-items:center;margin:0;padding:7px;gap:7px;text-align:center;line-height:1.35;border:1px solid var(--line);border-radius:13px;background:#f4f1fc;font-size:12px}
+.family-store-grid a:hover{border-color:var(--mint)}
+.family-store-grid img{display:block;width:100%;height:auto;border-radius:8px;background:#e8e3f2}
+.family-store-gallery figcaption{font-size:11px;color:var(--muted);margin:10px 0 0}
+.family-links{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.detail-entry .family-links .button{display:inline-flex;color:white;margin:0;text-decoration:none}
+.compass-family .family-store-preview{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center;justify-content:center;padding:18px 18px 65px;position:relative;width:min(100%,360px);margin:0}
+.family-store-preview img,.project-visual .family-card-screen{width:100%;height:auto;max-height:292px;object-fit:contain;display:block;border-radius:10px;filter:drop-shadow(0 10px 14px #44335a30)}
+.project-visual.family-visual-live{background:linear-gradient(145deg,#eee9ff,#f9e3ed)}
+.project-visual .family-card-screen{position:relative;width:auto;height: calc(100% - 22px);max-height:170px;border-radius:8px}
+@media(max-width:540px){.family-store-grid{gap:6px}.detail-entry .family-store-grid a{padding:4px;font-size:10px}.compass-family .family-store-preview{padding-bottom:54px}.compass-family .compass-art-label{bottom:11px;left:11px;right:11px}}
