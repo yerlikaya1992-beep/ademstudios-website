@@ -9,7 +9,8 @@
   const names = {
     kuran: "Kuran Lern-App",
     familie: "Familienreise",
-    vehicle: "Vehicle Dispatch"
+    vehicle: "Vehicle Dispatch",
+    smartkey: "SmartKey Fleet"
   };
   function chooseProject(id) {
     if (!Object.prototype.hasOwnProperty.call(names, id)) return;

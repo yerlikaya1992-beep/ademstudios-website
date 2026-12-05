@@ -69,3 +69,30 @@
 .portfolio-shot{margin:27px 0 22px;overflow:hidden;border:1px solid #526b73;border-radius:15px;background:#152935;box-shadow:0 20px 40px #0004}
 .portfolio-shot img{display:block;width:100%;height:auto;border-bottom:1px solid #526b73}
 .portfolio-shot figcaption{font-size:11px;line-height:1.7;color:#d0e3dc;padding:10px 14px}
+/* Projekt-Kompass: SmartKey Fleet und seine Projektkarte */
+.compass-controls{grid-template-columns:repeat(4,minmax(0,1fr))}
+.compass-controls .compass-choice{gap:10px;padding-inline:12px}
+.compass-choice-new{border-color:#5b9e8a;background:linear-gradient(145deg,#16393c,#142832)}
+.compass-choice-new .choice-ico{background:#96e6c52d}
+.compass-new-tag{display:inline-block;margin-left:4px;padding:0 6px;border-radius:20px;background:#aeead2;color:#12382d;font-size:9px;font-weight:800;vertical-align:1px}
+.compass-smartkey{margin:0;display:grid;grid-template-columns:minmax(0,1fr);align-content:center;justify-items:stretch;gap:12px;padding:16px;background:radial-gradient(ellipse at 87% 3%,#27594f,#162e3a 75%);border-color:#537d72}
+.compass-smartkey-label{justify-self:start;padding:4px 8px;border:1px solid #78ab97;border-radius:8px;color:#d4f7e8;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.compass-smartkey img{display:block;width:100%;height:auto;border-radius:13px;border:1px solid #6c9f8c}
+.compass-smartkey-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;font-size:11px}
+.compass-smartkey-flow span{padding:7px 4px;text-align:center;color:#e3faf0;border:1px solid #4f7b70;border-radius:8px;background:#122b34;overflow-wrap:anywhere}
+.compass-smartkey-flow b{color:#9fe0c8;font-size:10px;margin-right:3px}
+.project-card.full .visual-smartkey{padding:20px}
+.smartkey-roadmap{width:100%;max-width:385px;padding:17px;border-radius:16px;border:1px solid #628f7d;background:#112831;color:#f0fbf5}
+.smartkey-roadmap-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.smartkey-roadmap-head small,.smartkey-roadmap li small{display:block;color:#abd0c4;font-size:10px}
+.smartkey-roadmap-head strong{display:block;font-size:17px;line-height:1.28}
+.smartkey-roadmap-icon{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:10px;background:#284f4b;color:#bcefd7;font-size:21px}
+.smartkey-roadmap ol{margin:0;padding:0;display:grid;gap:5px;list-style:none}
+.smartkey-roadmap li{display:flex;align-items:center;gap:10px;padding:7px 9px;border-radius:8px;border:1px solid transparent;line-height:1.32}
+.smartkey-roadmap li b{font-size:11px;color:#ace4d1}
+.smartkey-roadmap li strong{font-size:12px}
+.smartkey-roadmap li.smartkey-roadmap-next{background:#264b45;border-color:#528577}
+@media(max-width:950px){.compass-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.compass-controls .compass-choice{padding:8px;gap:7px}.compass-choice .choice-ico{width:29px;height:29px;font-size:15px}.compass-choice strong{font-size:11px;line-height:1.28}.compass-choice small{font-size:9px;line-height:1.3;margin-top:3px}.compass-smartkey{min-height:0;padding:11px}.compass-smartkey-flow{font-size:10px}.project-card.full .visual-smartkey{padding:13px}}
+@media(max-width:355px){.compass-controls .compass-choice{padding:7px 5px;gap:5px}.compass-choice .choice-ico{width:24px;height:24px;font-size:12px}.compass-new-tag{margin-left:1px;padding:0 4px}}
+@media(max-width:700px){#compass-smartkey .compass-smartkey{grid-row:1}}

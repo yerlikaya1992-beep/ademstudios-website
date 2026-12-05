@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://ademstudios.com/">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" href="/assets/favicon-48.png">
 <link rel="stylesheet" href="/assets/site.css?v=portfolio-vorschau-dezember">
-<link rel="stylesheet" href="/assets/project-compass.css">
+<link rel="stylesheet" href="/assets/project-compass.css?v=smartkey-kompass">
 <meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
 <meta property="og:title" content="Adem Yerlikaya – persönliche App-Projekte">
 <meta property="og:description" content="Apps mit Herz, klare Ideen und echte Entwicklungsschritte. Persönliches Projektportfolio aus Berlin.">
@@ -41,7 +41,7 @@
   <header class="compass-heading">
     <div><div class="section-kicker">NEU · Interaktiv entdecken</div>
       <h2 id="compass-heading">Welches Projekt passt zu dir?</h2>
-      <p>Wähle, was dich interessiert. Entdecke die Idee dahinter, was heute schon funktioniert und was noch kommen soll.</p>
+      <p>Vier Projekte zum Entdecken: von spielerischem Lernen und Familienzielen bis zur Organisation von Fahrzeugen und Schlüsseln.</p>
     </div>
     <div class="compass-mini-icon" aria-hidden="true">✳</div>
   </header>
@@ -53,7 +53,10 @@
       <span class="choice-ico" aria-hidden="true">🌍</span><span><strong>Familie & Ziele</strong><small>Gemeinsam etwas erreichen</small></span>
     </button>
     <button class="compass-choice" type="button" data-compass-select="vehicle" aria-pressed="false" aria-controls="compass-vehicle">
-      <span class="choice-ico" aria-hidden="true">🧭</span><span><strong>Planen & Organisieren</strong><small>Aufträge im Blick behalten</small></span>
+      <span class="choice-ico" aria-hidden="true">🧭</span><span><strong>Planen & Organisieren</strong><small>Überführungen und Aufträge im Blick</small></span>
+    </button>
+    <button class="compass-choice compass-choice-new" type="button" data-compass-select="smartkey" aria-pressed="false" aria-controls="compass-smartkey">
+      <span class="choice-ico" aria-hidden="true">🔑</span><span><strong>Schichten &amp; Schlüssel</strong><small>SmartKey Fleet <span class="compass-new-tag">Neu</span></small></span>
     </button>
   </div>
   <div class="compass-panels">
@@ -117,6 +120,24 @@
         </div>
       </div>
     </article>
+    <article class="compass-panel" id="compass-smartkey" data-compass-panel="smartkey" hidden>
+      <div class="compass-copy">
+        <span class="compass-overline">SmartKey Fleet · frühe Projektidee</span>
+        <h3>Der Schlüssel zur richtigen Zeit.</h3>
+        <p>Wer eine Schicht beginnt, soll den Fahrzeugschlüssel im richtigen Zeitfenster abholen können. Am Ende der Schicht ist ein eigener Code für die Rückgabe vorgesehen.</p>
+        <div class="compass-progress" aria-label="Projektstand und Ausblick">
+          <div class="compass-progress-item"><b>Idee</b><span>Schichtplan und Schlüsselschrank verbinden, damit die Disposition nicht jede Übergabe einzeln organisieren muss.</span></div>
+          <div class="compass-progress-item"><b>Geplant</b><span>Den Ablauf als Nächstes mit erfundenen Schichten und Fahrzeugen durchspielen.</span></div>
+          <div class="compass-progress-item"><b>Status</b><span>Noch kein fertiges Produkt und nicht im Einsatz.</span></div>
+        </div>
+        <a href="/portfolio/#smartkey-fleet" class="button button-quiet button-small">Mehr zu SmartKey Fleet ↗</a>
+      </div>
+      <figure class="compass-feature compass-smartkey">
+        <span class="compass-smartkey-label">Konzeptillustration</span>
+        <img src="/assets/smartkey-fleet-konzept.svg" width="520" height="280" loading="lazy" decoding="async" alt="Illustrierter Schlüsselschrank mit Uhr und Häkchen für zeitlich geregelte Übergaben">
+        <figcaption class="compass-smartkey-flow"><span><b>01</b> Schicht</span><span><b>02</b> Abholen</span><span><b>03</b> Zurückgeben</span></figcaption>
+      </figure>
+    </article>
   </div>
   <p class="sr-only" data-compass-announcement aria-live="polite" aria-atomic="true"></p>
   <footer class="compass-foot"><span><strong>Ohne Tracking:</strong> Deine Auswahl bleibt nur auf dieser Seite.</span><span>Keine Anmeldung · keine persönlichen Daten</span></footer>
@@ -134,13 +155,13 @@
   <p>Ein gemeinsames Spar- und Reisejournal für Familien. Ziele, Beiträge und Meilensteine werden übersichtlich festgehalten – die App überweist kein echtes Geld. Die Android-App ist bei Google Play verfügbar.</p>
   <div class="project-bottom"><a href="https://familienreise.ademstudios.com/" rel="noopener noreferrer">Projektseite besuchen ↗</a><span>Für Android bei Google Play</span></div></div></article>
  <article class="project-card full smartkey-card" id="smartkey-fleet">
-  <div class="project-visual visual-smartkey" aria-hidden="true"><div class="smartkey-preview">
-   <img class="smartkey-cabinet" src="/assets/smartkey-fleet-konzept.svg" width="520" height="280" loading="lazy" decoding="async" alt=""><div class="smartkey-caption"><small>KONZEPTSKIZZE · KEIN FERTIGES PRODUKT</small><strong>Der Schlüssel zur richtigen Zeit.</strong></div>
-   <div class="smartkey-route"><span><b>01</b> Schicht</span><span><b>02</b> Zugang</span><span><b>03</b> Rückgabe</span></div>
+  <div class="project-visual visual-smartkey" aria-hidden="true"><div class="smartkey-roadmap">
+   <div class="smartkey-roadmap-head"><span class="smartkey-roadmap-icon" aria-hidden="true">↗</span><div><small>ENTWICKLUNGSPLAN</small><strong>Von der Idee zum Test</strong></div></div>
+   <ol><li><b>01</b><span><strong>Ablauf entwerfen</strong><small>Schicht, Abholung und Rückgabe</small></span></li><li class="smartkey-roadmap-next"><b>02</b><span><strong>Mit Beispieldaten testen</strong><small>Der nächste Schritt</small></span></li><li><b>03</b><span><strong>Hardware prüfen</strong><small>Erst nach der Simulation</small></span></li></ol>
   </div></div>
   <div class="project-copy"><span class="status smartkey-status">Neue Idee · frühe Konzeptphase</span><h3>SmartKey Fleet</h3>
-   <p>Wer eine Schicht beginnt, soll den Fahrzeugschlüssel zum passenden Zeitpunkt abholen und am Ende einfach zurückgeben können. Die Idee verbindet einen Schichtplan mit zeitlich begrenzten Zugangscodes für einen Schlüsselschrank.</p>
-   <div class="project-bottom"><a href="/portfolio/#smartkey-fleet">Die Idee ansehen ↗</a><span>Noch nicht im Einsatz</span></div>
+   <p>SmartKey Fleet ist ein Nebenprojekt für Fuhrparks. Im nächsten Schritt simuliere ich Schichtwechsel und Ausnahmen mit Beispieldaten. Erst wenn der Ablauf passt, prüfe ich einen echten Schlüsselschrank.</p>
+   <div class="project-bottom"><a href="/portfolio/#smartkey-fleet">Zum Entwicklungsstand ↗</a><span>Noch nicht im Einsatz</span></div>
   </div>
  </article>
  <article class="project-card full"><div class="project-visual visual-dispatch"><div class="vehicle-thumb"><img src="/assets/vehicle-demo/vehicle-orders-desktop.png" width="1440" height="900" loading="lazy" alt="Vehicle-Dispatch-Demo mit künstlichen Auftragsdaten"><span class="vehicle-thumb-label">Echter Demo-Screenshot · Beispieldaten</span></div></div>
@@ -161,5 +182,5 @@
 <section class="section-small" id="kontakt"><div class="container"><div class="cta-panel"><span class="eyebrow">Kontakt</span><h2>Eine Frage oder Rückmeldung?</h2><p>Du möchtest mir zu einem Projekt schreiben? Ich freue mich über konkrete Ideen, freundliche Rückmeldungen und Hinweise auf Fehler.</p><div class="actions"><a class="button button-primary" href="mailto:adem.studios@web.de?subject=Nachricht%20%C3%BCber%20ademstudios.com">E-Mail schreiben ↗</a></div></div></div></section>
 </main>
 <footer class="site-footer"><div class="container"><div class="foot-main"><div><div class="foot-title">Adem Yerlikaya</div><div class="fineprint">Persönliche Apps & digitale Projekte aus Berlin.</div></div><nav class="foot-links" aria-label="Fußnavigation"><a href="/portfolio/">Projekte</a><a href="/about/">Über mich</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/privacy.html" lang="en">Privacy (EN)</a></nav></div><div class="fineprint">© 2026 Adem Yerlikaya · Stand 5. Dezember 2026 · Keine Angebote zum Kauf auf dieser Seite.</div></div></footer>
-<script src="/assets/project-compass.js" defer></script>
+<script src="/assets/project-compass.js?v=smartkey-kompass" defer></script>
 </body></html>
