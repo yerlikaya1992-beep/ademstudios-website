@@ -99,3 +99,20 @@ h1,h2,h3{line-height:1.16;letter-spacing:-.045em}h1{font-size:clamp(44px,6vw,80p
 .kuran-feature figcaption strong{display:block;color:#f3faff;font-size:16px;margin-bottom:5px}
 @media(max-width:700px){.project-card.full .visual-smartkey{padding:12px}.smartkey-cabinet{max-height:150px}.kuran-feature{grid-template-columns:minmax(0,130px) minmax(0,1fr);gap:12px;padding:10px}.kuran-feature figcaption{font-size:12px}.kuran-feature figcaption strong{font-size:14px}}
 @media(max-width:360px){.kuran-feature{grid-template-columns:1fr}.kuran-feature img{max-width:155px;margin-inline:auto}}
+/* Four project cards around the homepage monogram */
+.orbit{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto minmax(244px,1fr) auto;column-gap:12px;padding:22px 4px;align-content:center}
+.orbit:before,.orbit-ring{inset:0;margin:auto}
+.orbit .orbit-center{grid-column:1/-1;grid-row:2;align-self:center}
+.orbit .float-chip{position:relative;inset:auto;max-width:100%;width:max-content;padding:10px 12px;gap:8px;align-self:center;line-height:1.26}
+.orbit .float-chip i{flex:none}
+.orbit .float-chip span{min-width:0}
+.orbit .float-chip small{display:block;line-height:1.32;margin-top:3px}
+.orbit .chip-one{grid-column:1;grid-row:1;justify-self:start}
+.orbit .chip-four{grid-column:2;grid-row:1;justify-self:end;border-color:#76b9a2;background:linear-gradient(145deg,#24463f,#182e35)}
+.orbit .chip-four i{background:#a7ead127;color:#b8f5d9}
+.orbit .chip-four small{color:#c3dfd3}
+.orbit .chip-three{grid-column:1;grid-row:3;justify-self:start}
+.orbit .chip-two{grid-column:2;grid-row:3;justify-self:end}
+@media(max-width:930px){.orbit{grid-template-rows:auto minmax(204px,1fr) auto;padding:16px 3px}}
+@media(max-width:700px){.orbit{grid-template-rows:auto minmax(200px,1fr) auto;padding:8px 0}.orbit .float-chip{padding:7px 8px;gap:7px}}
+@media(max-width:420px){.orbit{grid-template-rows:auto minmax(171px,1fr) auto;column-gap:7px}.orbit .float-chip{gap:6px;padding:7px}.orbit .float-chip i{width:26px;height:26px;font-size:15px}.orbit .float-chip small{font-size:8.5px}.orbit .chip-four svg{width:17px;height:17px}}
