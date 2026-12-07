@@ -1,0 +1,17 @@
+/* Fundsachen: scoped additions to the existing portfolio. */
+.orbit .chip-five{grid-column:1/-1;grid-row:4;justify-self:center;max-width:260px}
+.orbit .chip-five i{background:#d4efe8;color:#00685f}
+#kompass .compass-controls [data-compass-select="fundsachen"] .choice-ico{background:#d4efe8;color:#00685f}
+#kompass .compass-controls{grid-template-columns:repeat(3,minmax(0,1fr))}
+.compass-fundsachen{margin:0;display:grid;align-content:center;gap:12px;padding:16px;background:#e5f2ee;border-color:#a8cfc4}
+.compass-fundsachen img{width:100%;height:auto;display:block;border-radius:12px}
+.fundsachen-label{font-size:11px;color:#245a50;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.fundsachen-flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;color:#174e45;font-size:11px}
+.fundsachen-flow span{border:1px solid #a8cfc4;background:#f8fffc;border-radius:8px;text-align:center;padding:7px 3px;overflow-wrap:anywhere}
+.project-card .visual-fundsachen{background:#e5f2ee;padding:15px;min-height:180px}
+.visual-fundsachen img{position:relative;display:block;max-width:100%;width:100%;height:auto;max-height:250px;object-fit:contain}
+.fundsachen-status{background:#d4efe8;color:#174e45;border-color:#a8cfc4}
+.fundsachen-shot{background:#e5f2ee;border-color:#a8cfc4}
+@media(max-width:950px){#kompass .compass-controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.compass-fundsachen{min-height:0;padding:11px}.fundsachen-flow{font-size:10px}.orbit .chip-five{max-width:220px}.project-card.full .visual-fundsachen{height:auto;min-height:175px}}
+@media(max-width:350px){#kompass .compass-controls{grid-template-columns:1fr}}

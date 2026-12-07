@@ -10,7 +10,8 @@
     kuran: "Kuran Lern-App",
     familie: "Familienreise",
     vehicle: "Vehicle Dispatch",
-    smartkey: "SmartKey Fleet"
+    smartkey: "SmartKey Fleet",
+    fundsachen: "Fundsachen"
   };
   function chooseProject(id) {
     if (!Object.prototype.hasOwnProperty.call(names, id)) return;
